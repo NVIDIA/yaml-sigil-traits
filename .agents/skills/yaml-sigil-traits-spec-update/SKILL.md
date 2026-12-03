@@ -63,16 +63,16 @@ a proposed specification update for impact on this crate.
 
    ```shell
    git -C source-spec diff --stat "$old_spec..$new_spec" -- \
-     README.md \
-     signing-api.md \
-     verification-api.md \
-     transcription-api.md \
-     transcoding.md \
-     base64-requirements.md \
-     algorithms/ \
+     v1alpha1/README.md \
+     v1alpha1/signing-api.md \
+     v1alpha1/verification-api.md \
+     v1alpha1/transcription-api.md \
+     v1alpha1/transcoding.md \
+     v1alpha1/base64-requirements.md \
+     algorithms/v1alpha1/ \
      proto/yaml_sigil/v1alpha1/ \
      schema/YamlSigilSignature.v1alpha1.schema.json \
-     conformance/
+     conformance/v1alpha1/
    ```
 
    Review any unlisted changed files that could affect public trait, DTO,
@@ -150,3 +150,17 @@ a proposed specification update for impact on this crate.
    native executables, executable WebAssembly, installers, containers, retained
    CI or build outputs, GitHub Release assets, or separately generated source
    archives. Local and ephemeral compilation remains permitted for validation.
+
+## Versioned layout checkpoints
+
+Select the exact merged relocation commit, with `v1alpha1/README.md` as the
+contract entry point. The root README is a project index. Review
+`v1alpha1/`, `algorithms/v1alpha1/`, and `conformance/v1alpha1/` together with
+the stationary proto and schema collections. Functional freeze preserves the
+contract; editorial or layout maintenance does not imply an API change.
+
+Record the exact spec commit and validated traits revision or release in the
+pin update description. Keep the layout adoption independent of the later book
+and lifecycle checkpoints. Reference issue #125 without closing it; when spec
+issues #95 and #96 land, record their exact commits and a downstream PR or a reason
+no change is needed. Do not infer new draft support from the frozen layout.
