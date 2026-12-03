@@ -195,6 +195,6 @@ patent/IP, and non-endorsement notices are collected in
 [`THIRD_PARTY_NOTICES.md`](https://github.com/NVIDIA/yaml-sigil-traits/blob/main/THIRD_PARTY_NOTICES.md).
 
 The pinned specification has its own complete notice at
-[`source-spec/THIRD_PARTY_NOTICES.md`](https://github.com/NVIDIA/yaml-sigil-spec/blob/33f5e230e9a566f2a4417ca28c42fb7a49224046/THIRD_PARTY_NOTICES.md).
+[`source-spec/THIRD_PARTY_NOTICES.md`](https://github.com/NVIDIA/yaml-sigil-spec/blob/9295d4c7c72ec2cb5b7c9056a3164f1d1bed293d/THIRD_PARTY_NOTICES.md).
 The crate package excludes `source-spec/`; repository distributions that
 initialize the submodule must preserve that notice.
