@@ -193,7 +193,7 @@ mod platform {
         handle.as_raw_handle() as HANDLE
     }
 
-    fn require_handle_type(handle: &OwnedHandle, directory: bool) -> io::Result<()> {
+    fn require_handle_type(handle: &OwnedHandle, expected_directory: bool) -> io::Result<()> {
         let mut attributes = FILE_ATTRIBUTE_TAG_INFO::default();
         let attribute_ok = unsafe {
             GetFileInformationByHandleEx(
@@ -230,10 +230,12 @@ mod platform {
         if standard_ok == 0 {
             return Err(io::Error::last_os_error());
         }
-        if standard.Directory != directory {
+        // Windows BOOLEAN uses zero for false and any nonzero value for true.
+        let is_directory = standard.Directory != 0;
+        if is_directory != expected_directory {
             return Err(io::Error::new(
                 io::ErrorKind::InvalidData,
-                if directory {
+                if expected_directory {
                     "safe path component is not a directory"
                 } else {
                     "safe final path is not a regular file"
