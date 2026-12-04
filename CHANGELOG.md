@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.3-rc.3](https://github.com/NVIDIA/yaml-sigil-traits/compare/v0.4.3-rc.2...v0.4.3-rc.3) - 2026-12-04
+
+### Other
+
+- describe where Cargo Deny checks each graph
+- *(xtask)* scope Windows duplicate exceptions to the xtask
+- *(xtask)* update Windows bindings to 0.101.0
+- *(deps)* refresh library and development dependencies
+
 ## [0.4.3-rc.2](https://github.com/NVIDIA/yaml-sigil-traits/compare/v0.4.3-rc.1...v0.4.3-rc.2) - 2026-12-04
 
 ### Changed
