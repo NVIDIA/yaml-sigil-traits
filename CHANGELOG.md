@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.3-rc.2](https://github.com/NVIDIA/yaml-sigil-traits/compare/v0.4.3-rc.1...v0.4.3-rc.2) - 2026-12-04
+
+### Changed
+
+- Update crate documentation and Rustdoc links to the pinned, versioned
+  `v1alpha1` specification
+  ([#139](https://github.com/NVIDIA/yaml-sigil-traits/pull/139)).
+
 ## [0.4.3-rc.1](https://github.com/NVIDIA/yaml-sigil-traits/compare/v0.4.2...v0.4.3-rc.1) - 2026-11-12
 
 ### Changed
