@@ -288,8 +288,11 @@ test "$(cargo-audit --version)" = "cargo-audit 0.22.2"
 test "$(cargo-deny --version)" = "cargo-deny 0.20.2"
 ```
 
-Cargo Deny reads the repository-wide policy from `deny.toml` and the crate-specific
-license exceptions for each graph from the nearest `deny.exceptions.toml`.
+Cargo Deny reads `deny.toml` for the library graph and `xtask/deny.toml` for the
+isolated xtask graph. Both use the same license and source rules. The xtask
+profile permits only the listed Windows binding releases to coexist while
+transitive requirements still select the older bindings. Each graph reads its
+license exceptions from the nearest `deny.exceptions.toml`.
 The root check resolves the uncommitted crate graph, while the xtask check uses
 its committed lockfile. Both dependency-policy checks use all features,
 regardless of the selected public-crate compilation features.
