@@ -73,7 +73,11 @@ patch's `rc.1`, such as `0.4.1` to `0.4.2-rc.1`. The completed preparation
 still requires both `Cargo.toml` and
 `CHANGELOG.md` to change. Follow `RELEASING.md` for the source checks and approvals.
 
-### Maintain dependency license exceptions
+### Maintain dependency policy
+
+Cargo Deny checks the library with `deny.toml` and the developer xtask with
+`xtask/deny.toml`. Keep each duplicate-version exception in the graph that
+requires it and scope the exception to the required crate version.
 
 Review the resolved dependency's license terms before changing an exception.
 Keep each exception scoped to its intended crate, license, and version range,
