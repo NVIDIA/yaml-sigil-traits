@@ -41,7 +41,7 @@ pub enum ArtifactForm {
 /// See the specification's [conformance profiles] and the decoder and YAML
 /// policy fields on [`VerifierCapabilities`].
 ///
-/// [conformance profiles]: https://github.com/NVIDIA/yaml-sigil-spec/blob/main/verification-api.md#conformance-profiles
+/// [conformance profiles]: https://github.com/NVIDIA/yaml-sigil-spec/blob/main/v1alpha1/verification-api.md#conformance-profiles
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
 pub enum AdvertisedConformanceProfile {
     Strict,
@@ -70,7 +70,7 @@ pub struct VerifierCapabilities {
     pub implementation_version: &'static str,
 }
 
-/// Distinguishable verifier states for a well-formed invocation (see `source-spec/verification-api.md`).
+/// Distinguishable verifier states for a well-formed invocation (see `source-spec/v1alpha1/verification-api.md`).
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum VerifierState {
     /// Cryptographic success; returns exact signed payload bytes.
@@ -157,7 +157,7 @@ pub struct VerifierOptions {
     /// `VerifyRequest.algorithm_parameters` (IDL field). The two supported algorithms
     /// define no parameters; a non-empty value yields
     /// [`InvocationError::InvalidAlgorithmParameters`] before any artifact bytes are
-    /// inspected. See `source-spec/conformance/alg-{ed25519,ecdsa}/algorithm-parameters-present.expected.txt`.
+    /// inspected. See `source-spec/conformance/v1alpha1/alg-{ed25519,ecdsa}/algorithm-parameters-present.expected.txt`.
     pub algorithm_parameters: Vec<u8>,
 }
 
