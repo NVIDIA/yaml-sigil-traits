@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.3](https://github.com/NVIDIA/yaml-sigil-traits/compare/v0.4.3-rc.3...v0.4.3) - 2026-12-05
+
+### Changed
+
+- Promote the tested `0.4.3-rc.3` contract to stable. Public APIs are unchanged.
+
 ## [0.4.3-rc.3](https://github.com/NVIDIA/yaml-sigil-traits/compare/v0.4.3-rc.2...v0.4.3-rc.3) - 2026-12-04
 
 ### Other
